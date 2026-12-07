@@ -1,0 +1,22 @@
+[1.091s] Invoking command in '/root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot': PS1=\[\033[01;35m\]kinova\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_python) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build --no-deps symlink_data --force
+[1.425s] running develop
+[1.616s] running egg_info
+[1.636s] writing guard_robot.egg-info/PKG-INFO
+[1.636s] writing dependency_links to guard_robot.egg-info/dependency_links.txt
+[1.637s] writing entry points to guard_robot.egg-info/entry_points.txt
+[1.637s] writing requirements to guard_robot.egg-info/requires.txt
+[1.638s] writing top-level names to guard_robot.egg-info/top_level.txt
+[1.680s] reading manifest file 'guard_robot.egg-info/SOURCES.txt'
+[1.680s] writing manifest file 'guard_robot.egg-info/SOURCES.txt'
+[1.702s] running build_ext
+[1.702s] Creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard-robot.egg-link (link to .)
+[1.703s] Installing fake_face script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+[1.703s] Installing fake_person script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+[1.703s] Installing guard_brain script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+[1.703s] 
+[1.704s] Installed /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot
+[1.704s] running symlink_data
+[1.704s] symbolically linking /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/resource/guard_robot -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/ament_index/resource_index/packages
+[1.704s] symbolically linking /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/package.xml -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/guard_robot
+[1.704s] symbolically linking /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/launch/guard_sim.launch.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/guard_robot/launch
+[1.731s] Invoked command in '/root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot' returned '0': PS1=\[\033[01;35m\]kinova\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_python) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build --no-deps symlink_data --force

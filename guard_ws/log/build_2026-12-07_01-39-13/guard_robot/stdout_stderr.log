@@ -1,0 +1,20 @@
+running develop
+running egg_info
+writing guard_robot.egg-info/PKG-INFO
+writing dependency_links to guard_robot.egg-info/dependency_links.txt
+writing entry points to guard_robot.egg-info/entry_points.txt
+writing requirements to guard_robot.egg-info/requires.txt
+writing top-level names to guard_robot.egg-info/top_level.txt
+reading manifest file 'guard_robot.egg-info/SOURCES.txt'
+writing manifest file 'guard_robot.egg-info/SOURCES.txt'
+running build_ext
+Creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard-robot.egg-link (link to .)
+Installing fake_face script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+Installing fake_person script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+Installing guard_brain script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+
+Installed /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot
+running symlink_data
+symbolically linking /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/resource/guard_robot -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/ament_index/resource_index/packages
+symbolically linking /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/package.xml -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/guard_robot
+symbolically linking /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/launch/guard_sim.launch.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/guard_robot/launch

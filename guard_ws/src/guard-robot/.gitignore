@@ -1,0 +1,13 @@
+# colcon output (if the repo is cloned as a workspace root by mistake)
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.pytest_cache/
+# machine-specific results
+camera_check.jpg
+camera_calibration.json
+*.before_pi_stream
+# Wynton's vision models stay in his install, not in git
+*.onnx

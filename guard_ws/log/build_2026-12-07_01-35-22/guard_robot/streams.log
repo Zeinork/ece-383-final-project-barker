@@ -1,0 +1,55 @@
+[0.764s] Invoking command in '/root/workspaces/ece-383-final-project-barker/guard_ws/src/guard-robot/guard_robot': PS1=\[\033[01;35m\]kinova\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_python) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/guard_robot build --build-base /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build install --record /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/install.log --install-scripts $base/lib/guard_robot --single-version-externally-managed install_data
+[1.023s] running egg_info
+[1.023s] creating ../../../build/guard_robot/guard_robot.egg-info
+[1.041s] writing ../../../build/guard_robot/guard_robot.egg-info/PKG-INFO
+[1.041s] writing dependency_links to ../../../build/guard_robot/guard_robot.egg-info/dependency_links.txt
+[1.041s] writing entry points to ../../../build/guard_robot/guard_robot.egg-info/entry_points.txt
+[1.042s] writing requirements to ../../../build/guard_robot/guard_robot.egg-info/requires.txt
+[1.043s] writing top-level names to ../../../build/guard_robot/guard_robot.egg-info/top_level.txt
+[1.043s] writing manifest file '../../../build/guard_robot/guard_robot.egg-info/SOURCES.txt'
+[1.083s] reading manifest file '../../../build/guard_robot/guard_robot.egg-info/SOURCES.txt'
+[1.084s] writing manifest file '../../../build/guard_robot/guard_robot.egg-info/SOURCES.txt'
+[1.084s] running build
+[1.084s] running build_py
+[1.084s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build
+[1.085s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib
+[1.085s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot
+[1.085s] copying guard_robot/__init__.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot
+[1.086s] copying guard_robot/fake_face.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot
+[1.086s] copying guard_robot/fake_person.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot
+[1.086s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/scripts
+[1.087s] copying guard_robot/scripts/__init__.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/scripts
+[1.087s] copying guard_robot/scripts/arm.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/scripts
+[1.088s] copying guard_robot/scripts/guard_brain.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/scripts
+[1.089s] running install
+[1.094s] running install_lib
+[1.113s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot
+[1.113s] copying /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/__init__.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot
+[1.113s] copying /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/fake_face.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot
+[1.114s] copying /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/fake_person.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot
+[1.114s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/scripts
+[1.114s] copying /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/scripts/__init__.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/scripts
+[1.114s] copying /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/scripts/arm.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/scripts
+[1.114s] copying /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build/lib/guard_robot/scripts/guard_brain.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/scripts
+[1.115s] byte-compiling /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/__init__.py to __init__.cpython-312.pyc
+[1.115s] byte-compiling /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/fake_face.py to fake_face.cpython-312.pyc
+[1.116s] byte-compiling /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/fake_person.py to fake_person.cpython-312.pyc
+[1.117s] byte-compiling /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/scripts/__init__.py to __init__.cpython-312.pyc
+[1.117s] byte-compiling /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/scripts/arm.py to arm.cpython-312.pyc
+[1.119s] byte-compiling /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot/scripts/guard_brain.py to guard_brain.cpython-312.pyc
+[1.122s] running install_data
+[1.122s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/ament_index
+[1.122s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/ament_index/resource_index
+[1.122s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/ament_index/resource_index/packages
+[1.122s] copying resource/guard_robot -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/ament_index/resource_index/packages
+[1.123s] copying package.xml -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/guard_robot
+[1.123s] creating /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/guard_robot/launch
+[1.123s] copying launch/guard_sim.launch.py -> /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/share/guard_robot/launch
+[1.124s] running install_egg_info
+[1.144s] Copying ../../../build/guard_robot/guard_robot.egg-info to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages/guard_robot-0.1.0-py3.12.egg-info
+[1.145s] running install_scripts
+[1.259s] Installing fake_face script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+[1.260s] Installing fake_person script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+[1.260s] Installing guard_brain script to /root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/guard_robot
+[1.260s] writing list of installed files to '/root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/install.log'
+[1.284s] Invoked command in '/root/workspaces/ece-383-final-project-barker/guard_ws/src/guard-robot/guard_robot' returned '0': PS1=\[\033[01;35m\]kinova\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/workspaces/ece-383-final-project-barker/guard_ws/install/guard_robot/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros_python) /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/guard_robot build --build-base /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/build install --record /root/workspaces/ece-383-final-project-barker/guard_ws/build/guard_robot/install.log --install-scripts $base/lib/guard_robot --single-version-externally-managed install_data

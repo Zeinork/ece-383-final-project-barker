@@ -1,0 +1,4 @@
+[console_scripts]
+fake_face = guard_robot.fake_face:main
+fake_person = guard_robot.fake_person:main
+guard_brain = guard_robot.scripts.guard_brain:main
