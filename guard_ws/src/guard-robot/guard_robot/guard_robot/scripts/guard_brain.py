@@ -97,8 +97,8 @@ ALLOW_UNSTAMPED = os.environ.get("FAKE_OK") == "1"
 # Wall-clock seconds (time.monotonic): the detector runs in real time even
 # when the arm is simulated in Gazebo, so the robot's sim clock is not used.
 STALE_AFTER = 0.5    # no message for this long -> target invalid (receiver/tunnel down)
-PRESENT_HOLD = 0.9   # continuous validity needed before the robot reacts (filters noise)
-LOST_TIMEOUT = 2.5   # continuous invalidity before the person counts as gone
+PRESENT_HOLD = 2.0   # continuous validity needed before the robot reacts (filters noise)
+LOST_TIMEOUT = 0.2   # continuous invalidity before the person counts as gone
 WAIT_PERIOD = 0.1    # seconds between checks while watching or insulting
 PATROL_DWELL = 2.5   # hold still this long after each patrol step so the arm camera
                      # sees steady frames (detector needs ~1 s of a person, then PRESENT_HOLD)
